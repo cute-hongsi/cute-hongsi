@@ -21,8 +21,7 @@
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cute-hongsi&show_icons=true&bg_color=FFF7FB&title_color=D98BB0&text_color=4A4A6A&icon_color=9DB8F2&border_color=F3D9E5" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cute-hongsi&layout=compact&bg_color=FFF7FB&title_color=D98BB0&text_color=4A4A6A&border_color=F3D9E5" />
+  <img src="https://streak-stats.demolab.com?user=cute-hongsi&background=FFF7FB&border=F3D9E5&ring=D98BB0&fire=9DB8F2&currStreakLabel=4A4A6A&sideLabels=4A4A6A&currStreakNum=4A4A6A&sideNums=4A4A6A&dates=8A8AA8" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9E4FF,50:E3D7FF,100:FFD6E8&height=120&section=footer" />
